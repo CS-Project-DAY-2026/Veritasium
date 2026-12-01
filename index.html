@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VERITASIUM 3D — Truth Bureau</title>
+  <link rel="stylesheet" href="/src/ui/styles.css" />
+</head>
+<body>
+  <!-- 3D Viewport Canvas -->
+  <canvas id="game-canvas" aria-label="VERITASIUM 3D Aether City Viewport"></canvas>
+
+  <!-- Loading & Startup / Error Overlay -->
+  <div id="screen-overlay" class="overlay active" role="dialog" aria-live="polite">
+    <div class="panel">
+      <p class="eyebrow">AETHER CITY • TRUTH BUREAU</p>
+      <h1>VERITASIUM</h1>
+      <p class="tagline">“Question the intelligence. Verify the truth.”</p>
+      <p id="status-message" class="status-text">Initializing 3D environment...</p>
+      <button id="start-btn" class="primary-btn" hidden>Enter Aether City</button>
+    </div>
+  </div>
+
+  <!-- Minimal Accessible In-World HUD -->
+  <div id="hud" class="hud" hidden>
+    <header class="hud-top">
+      <div class="badge">ZONE: <span id="hud-zone">Aether City — Truth Bureau Plaza (Test)</span></div>
+      <button id="audio-toggle-btn" class="secondary-btn" aria-pressed="false">Audio: Off</button>
+    </header>
+
+    <div id="crosshair" class="crosshair" aria-hidden="true"></div>
+
+    <div id="interact-prompt" class="interact-prompt" role="status" aria-live="polite" hidden>
+      <span id="interact-label">Inspect Object</span>
+    </div>
+
+    <footer class="hud-bottom">
+      <p id="feedback-banner" class="feedback-text">
+        Move: <strong>WASD / Arrows</strong> • Look: <strong>Click & Drag</strong> (or Lock Pointer) • Interact: <strong>Click Object</strong>
+      </p>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
